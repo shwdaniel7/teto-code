@@ -1,61 +1,63 @@
 # teto-code
 
-A Kasane Teto em pixel art dentro do Claude Code. Ela fica em cima do prompt e muda de expressão conforme o Claude trabalha.
+[Português](README.pt-BR.md)
 
-*A pixel-art Kasane Teto that lives above your Claude Code prompt and reacts to what Claude is doing. Her lines are in Brazilian Portuguese.*
+A Claude Code plugin that puts a pixel-art Kasane Teto above your prompt. She eats bread while a command runs, jumps when something fails and falls asleep if you wander off.
 
-![A Teto comendo pão enquanto um comando roda](teto.png)
+Her lines are in Brazilian Portuguese for now. You can [change them](#changing-her-lines).
 
-## Instalar
+![Teto eating bread while a command runs](teto.png)
 
-No prompt do Claude Code:
+## Install
+
+In the Claude Code prompt:
 
 ```
 /plugin install teto-code --marketplace shwdaniel7/teto-code
 ```
 
-Responda `y` para adicionar o marketplace e escolha o escopo de usuário, para ela aparecer em todas as conversas.
+Answer `y` to add the marketplace, then pick the user scope so she shows up in every conversation.
 
-O desenho precisa de um terminal que mostre imagens, como **kitty** ou **Ghostty**. Nos outros, aparece a palavra "teto" no lugar dela, com o mesmo texto ao lado. O tamanho foi pensado para células de 8x18 pixels, então em outras fontes ela pode sair um pouco esticada.
+You need a terminal that can display images, such as kitty or Ghostty. Anywhere else you get the word "teto" in her place, with the same text next to it. The sprites were made for 8x18 pixel cells, so she may look a bit stretched with other fonts.
 
-## O que ela faz
+## What she does
 
-| Situação | Teto |
+| When | Teto |
 |---|---|
-| Claude pensando | pisca e fala |
-| Usando uma ferramenta | come pão |
-| Claude fez uma pergunta | dá uma piscadinha |
-| Terminou | comemora e mostra o tempo |
-| Uma ferramenta falhou | toma um susto |
-| Você interrompeu | fica tonta |
-| 5 minutos parada | dorme |
+| Claude is thinking | blinks and talks |
+| Claude is using a tool | eats bread |
+| Claude asks you something | winks |
+| Claude is done | cheers and shows how long it took |
+| A tool fails | gets a scare |
+| You interrupt | gets dizzy |
+| 5 minutes idle | sleeps |
 
-Ao lado aparecem o que está sendo feito e quantas ferramentas foram usadas. A tela de início, o texto de carregamento ("Mastigando pão…") e o fim da resposta ("♪ cantou por 42s") também mudam. Parada ou dormindo, ela não anima, para poupar bateria.
+Next to her you see what Claude is doing and how many tools it has used. The plugin also replaces the loading text ("Mastigando pão…", chewing bread) and the end of each reply ("♪ cantou por 42s", sang for 42s). She doesn't animate while idle or asleep, to save battery.
 
-O mod não acessa a rede, não lê seus arquivos e não muda as respostas do Claude.
+The plugin doesn't use the network, read your files or change Claude's replies.
 
-**Esconder:** clique no `[-]` ou use `ctrl+x ctrl+a`.
+To hide her, click `[-]` or press `ctrl+x ctrl+a`.
 
-## Tema de cores (opcional)
+## Color theme (optional)
 
-O plugin não instala o tema. Copie o arquivo e escolha **Teto** em `/theme`:
+The plugin doesn't install the theme. Copy the file and pick Teto in `/theme`:
 
 ```sh
 mkdir -p ~/.claude/themes
 curl -o ~/.claude/themes/teto.json https://raw.githubusercontent.com/shwdaniel7/teto-code/main/tema/teto.json
 ```
 
-## Mudar as falas
+## Changing her lines
 
-As falas, as palavras do carregamento e os quadros da animação estão no começo de `hooks/register.tsx`. Para testar uma cópia sua:
+The loading words, the animation frames and the line for each tool are at the top of `hooks/register.tsx`. The other lines are further down in the same file. To try your own copy:
 
 ```sh
 claude --plugin-dir ./teto-code
 claude plugin test ./teto-code
 ```
 
-## Créditos
+## Credits
 
-Os sprites são do [tetoOS](https://github.com/saxxumm/tetoOS), de saxxumm, sob licença MIT (`LICENSE-tetoOS`). Kasane Teto pertence à TWINDRILL. Este é um projeto de fã, sem vínculo com ela nem com a Anthropic.
+The sprites come from [tetoOS](https://github.com/saxxumm/tetoOS) by saxxumm, under the MIT license (`LICENSE-tetoOS`). Kasane Teto belongs to TWINDRILL. This is a fan project, not affiliated with TWINDRILL or Anthropic.
 
-Código sob a licença [MIT](LICENSE).
+The code is under the [MIT](LICENSE) license.

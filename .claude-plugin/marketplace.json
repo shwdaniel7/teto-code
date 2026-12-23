@@ -1,5 +1,5 @@
 {
   "name": "teto",
-  "owner": { "name": "hikki" },
+  "owner": { "name": "shwdaniel7" },
   "plugins": [{ "name": "teto-code", "source": "./" }]
 }

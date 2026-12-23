@@ -2,7 +2,7 @@
   "name": "teto-code",
   "version": "0.1.0",
   "description": "Kasane Teto em pixel art no Claude Code, com expressao que muda conforme o trabalho",
-  "author": { "name": "hikki" },
+  "author": { "name": "shwdaniel7" },
   "license": "MIT",
   "types": "./types/index.d.ts"
 }
