@@ -1,0 +1,5 @@
+{
+  "name": "teto",
+  "owner": { "name": "hikki" },
+  "plugins": [{ "name": "teto-code", "source": "./" }]
+}

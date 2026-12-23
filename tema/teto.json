@@ -1,0 +1,16 @@
+{
+  "name": "Teto",
+  "base": "dark",
+  "overrides": {
+    "claude": "#d9201f", "claudeShimmer": "#ff6b66",
+    "text": "#d8d0d4", "inverseText": "#111017", "inactive": "#948697", "inactiveShimmer": "#b8abba", "subtle": "#5a4a55",
+    "suggestion": "#ff5a55", "permission": "#e8475a", "permissionShimmer": "#ff8a94", "remember": "#e07a86",
+    "promptBorder": "#a01a1c", "promptBorderShimmer": "#d9201f",
+    "error": "#ff5f5f", "warning": "#d9a441", "success": "#8fae6a",
+    "planMode": "#c98a94", "autoAccept": "#e07a86", "bashBorder": "#ff5a55",
+    "userMessageBackground": "#24161c", "userMessageBackgroundHover": "#301c24",
+    "bashMessageBackgroundColor": "#20151a", "memoryBackgroundColor": "#24161c", "selectionBg": "#5c1a22",
+    "rate_limit_fill": "#d9201f", "rate_limit_empty": "#3a2229",
+    "briefLabelYou": "#e07a86", "briefLabelClaude": "#d9201f"
+  }
+}
